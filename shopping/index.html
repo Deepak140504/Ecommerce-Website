@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shopping Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🛍️ Shopping Center</div>
+
+    <input type="text" id="search" placeholder="Search products..." onkeyup="searchProduct()">
+
+    <div class="cart-icon">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </div>
+</header>
+
+<!-- ADS -->
+<div class="ad-banner">
+    <div class="ad-track">
+        <div class="ad">🔥 Mega Sale 80% OFF</div>
+        <div class="ad">⚡ Flash Deals</div>
+        <div class="ad">🎁 Free Delivery</div>
+        <div class="ad">📱 New Launches</div>
+        <div class="ad">💥 Clearance Sale</div>
+    </div>
+</div>
+
+<!-- SLIDER -->
+<div class="slider">
+    <img id="slide-img">
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+    <div id="product-list"></div>
+
+    <div class="cart">
+        <h2>🛒 Cart</h2>
+        <div id="cart-items"></div>
+
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <button onclick="openCheckout()" class="buy">Buy Now</button>
+        <button onclick="clearCart()" class="clear">Clear Cart</button>
+    </div>
+
+</div>
+
+<!-- CHECKOUT -->
+<div id="checkout" class="modal">
+    <div class="modal-box">
+
+        <h2>Checkout</h2>
+        <p>Total Amount: ₹<span id="final-total">0</span></p>
+
+        <h3>Select Payment Method</h3>
+
+        <button onclick="pay('COD')">💵 Cash on Delivery</button>
+        <button onclick="pay('CARD')">💳 Card Payment</button>
+        <button onclick="pay('UPI')">📲 UPI Payment</button>
+
+        <br><br>
+        <button onclick="closeCheckout()">Close</button>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
